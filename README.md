@@ -21,6 +21,7 @@
 
 ## 我做的一些小东西
  - [xiao-fu-sama](https://github.com/frisk142/xiao_fu_sama): 一个基于deepseek的人工智能桌面宠物
+ - [blog](https://github.com/frisk142/blog): 基于vue的个人博客框架
 
 <br>
 <br>
